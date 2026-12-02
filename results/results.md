@@ -72,8 +72,8 @@ The final physical parameters computed from the Arrhenius experimental sequences
 
 | Trap Label | Peak Temperature (K) | Activation Energy ($E_a$) | Capture Cross-Section ($\sigma_n$) | Probable Physical Context |
 | :---: | :---: | :---: | :---: | :--- |
-| **T1** | 465 K[cite: 1] | $0.397 \pm 0.016 \text{ eV}$[cite: 1] | $4.46\times10^{-19} \pm 1.6 \text{ cm}^2$[cite: 1] | Heterostructure interface states / defect-assisted structural trapping[cite: 1]. |
-| **T2** | 440 K[cite: 1] | $0.520 \pm 0.058 \text{ eV}$[cite: 1] | $6.06\times10^{-18} \pm 5.5 \text{ cm}^2$[cite: 1] | Deep carbon-related acceptor complexes localized inside the GaN buffer[cite: 1]. |
+| **T1** | 465 K | $0.397 \pm 0.016 \text{ eV}$ | $4.46\times10^{-19} \pm 1.6 \text{ cm}^2$ | Heterostructure interface states / defect-assisted structural trapping[cite: 1]. |
+| **T2** | 440 K | $0.520 \pm 0.058 \text{ eV}$ | $6.06\times10^{-18} \pm 5.5 \text{ cm}^2$ | Deep carbon-related acceptor complexes localized inside the GaN buffer. |
 
 ---
 
